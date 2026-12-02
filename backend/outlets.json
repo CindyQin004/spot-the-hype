@@ -1,0 +1,32 @@
+{
+  "_note": "Hand-curated ownership notes, compiled from public information as of mid-2026. Ownership and deals change: verify before citing. 'ai_ties' lists interests a reader may want to weigh; it is not an accusation of bias.",
+  "outlets": {
+    "axios.com": {"name": "Axios", "owner": "Cox Enterprises (acquired 2022)", "type": "news", "business_model": "Advertising, sponsorships and paid 'Axios Pro' subscriptions."},
+    "semafor.com": {"name": "Semafor", "owner": "Independent venture-funded startup (founded 2022 by Justin Smith and Ben Smith)", "type": "news", "business_model": "Advertising, sponsorships and events."},
+    "wionews.com": {"name": "WION", "owner": "Zee Media / Essel Group (India)", "type": "news", "business_model": "Advertising-supported TV and web; traffic-driven 'trending' section."},
+    "nytimes.com": {"name": "The New York Times", "owner": "The New York Times Company (publicly traded)", "type": "news", "business_model": "Mainly reader subscriptions, plus advertising.", "ai_ties": "Is suing OpenAI and Microsoft over use of its articles to train AI (filed 2023), and has licensed content to Amazon for AI use."},
+    "washingtonpost.com": {"name": "The Washington Post", "owner": "Jeff Bezos (via Nash Holdings)", "type": "news", "business_model": "Subscriptions and advertising.", "ai_ties": "Owner Jeff Bezos founded Amazon, a major AI cloud provider and investor in Anthropic."},
+    "wsj.com": {"name": "The Wall Street Journal", "owner": "News Corp (Dow Jones)", "type": "news", "business_model": "Subscriptions and advertising.", "ai_ties": "Parent News Corp signed a multi-year content licensing deal with OpenAI in 2024."},
+    "businessinsider.com": {"name": "Business Insider", "owner": "Axel Springer", "type": "news", "business_model": "Advertising and subscriptions.", "ai_ties": "Parent Axel Springer signed a content licensing deal with OpenAI (Dec 2023)."},
+    "theatlantic.com": {"name": "The Atlantic", "owner": "Emerson Collective (Laurene Powell Jobs)", "type": "news", "business_model": "Subscriptions, advertising and events.", "ai_ties": "Signed a content and product partnership with OpenAI in 2024."},
+    "theverge.com": {"name": "The Verge", "owner": "Vox Media", "type": "news", "business_model": "Advertising.", "ai_ties": "Parent Vox Media signed a content licensing deal with OpenAI in 2024."},
+    "vox.com": {"name": "Vox", "owner": "Vox Media", "type": "news", "business_model": "Advertising and memberships.", "ai_ties": "Vox Media signed a content licensing deal with OpenAI in 2024."},
+    "ft.com": {"name": "Financial Times", "owner": "Nikkei Inc.", "type": "news", "business_model": "Subscriptions.", "ai_ties": "Signed a content licensing partnership with OpenAI in 2024."},
+    "apnews.com": {"name": "Associated Press", "owner": "Not-for-profit cooperative owned by member news organizations", "type": "news", "business_model": "Licensing its reporting to other outlets.", "ai_ties": "Licensed part of its text archive to OpenAI (2023)."},
+    "reuters.com": {"name": "Reuters", "owner": "Thomson Reuters (publicly traded)", "type": "news", "business_model": "Selling news to media clients and terminals; parent sells professional data products.", "ai_ties": "Parent Thomson Reuters sells AI products for legal and tax professionals (e.g. CoCounsel)."},
+    "bloomberg.com": {"name": "Bloomberg", "owner": "Bloomberg L.P. (Michael Bloomberg)", "type": "news", "business_model": "Primarily Terminal subscriptions sold to finance professionals.", "ai_ties": "Builds AI features for its Terminal; finance readers are its core audience."},
+    "cnbc.com": {"name": "CNBC", "owner": "NBCUniversal (Comcast)", "type": "news", "business_model": "Advertising-supported TV and web, investor-focused audience."},
+    "cnn.com": {"name": "CNN", "owner": "Warner Bros. Discovery", "type": "news", "business_model": "Advertising, cable fees and digital subscriptions."},
+    "foxnews.com": {"name": "Fox News", "owner": "Fox Corporation", "type": "news", "business_model": "Advertising and cable fees."},
+    "foxbusiness.com": {"name": "Fox Business", "owner": "Fox Corporation", "type": "news", "business_model": "Advertising and cable fees."},
+    "theguardian.com": {"name": "The Guardian", "owner": "Scott Trust Ltd.", "type": "news", "business_model": "Reader contributions and advertising.", "ai_ties": "Announced a content partnership with OpenAI in 2025."},
+    "forbes.com": {"name": "Forbes", "owner": "Forbes Global Media Holdings", "type": "news", "business_model": "Advertising, plus a large paid contributor network — check whether the author is staff or a 'contributor'."},
+    "fortune.com": {"name": "Fortune", "owner": "Fortune Media (Chatchaval Jiaravanon)", "type": "news", "business_model": "Advertising, subscriptions and events."},
+    "techcrunch.com": {"name": "TechCrunch", "owner": "Yahoo (Apollo Global Management)", "type": "news", "business_model": "Advertising and tech events aimed at startups and investors."},
+    "budgetlab.yale.edu": {"name": "The Budget Lab at Yale", "owner": "Yale University", "type": "research", "business_model": "Non-partisan academic policy research."},
+    "digitaleconomy.stanford.edu": {"name": "Stanford Digital Economy Lab", "owner": "Stanford University (HAI)", "type": "research", "business_model": "Academic research; funding sources are listed on its site."},
+    "brookings.edu": {"name": "Brookings Institution", "owner": "Non-profit think tank", "type": "research", "business_model": "Donations and grants; donors are disclosed annually."},
+    "bls.gov": {"name": "U.S. Bureau of Labor Statistics", "owner": "U.S. Department of Labor", "type": "research", "business_model": "Government statistical agency."},
+    "ilo.org": {"name": "International Labour Organization", "owner": "United Nations agency", "type": "research", "business_model": "Funded by member states."}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Spot the Hype",
+  "version": "1.0.0",
+  "description": "Hover over a byline to see who wrote it and who owns the outlet; analyze AI-and-jobs articles for hype.",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "Spot the Hype" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

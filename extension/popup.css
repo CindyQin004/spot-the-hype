@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+body { width: 380px; margin: 0; padding: 14px; font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1f2937; background: #fffdf8; }
+h1 { margin: 0; font-size: 18px; color: #92400e; }
+.sub { margin: 2px 0 10px; color: #6b7280; }
+button { background: #b45309; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font-weight: 600; cursor: pointer; width: 100%; }
+button:disabled { opacity: .6; cursor: wait; }
+button.secondary { background: #e5e7eb; color: #111827; width: auto; padding: 5px 10px; }
+.status { margin: 8px 0 0; color: #6b7280; }
+.status.err { color: #b91c1c; }
+
+.info { margin: 10px 0; padding: 8px 10px; background: #fff; border: 1px solid #efe6d6; border-radius: 10px; }
+.info .h { font-weight: 700; }
+.info .m { color: #6b7280; font-size: 12px; }
+
+.hl { display: flex; align-items: center; justify-content: space-between; margin: 6px 0; font-size: 12px; }
+.legend span { display: inline-block; padding: 0 5px; border-radius: 3px; margin-left: 4px; }
+
+.box { margin: 8px 0; border: 1px solid #efe6d6; border-radius: 10px; background: #fff; }
+.box summary { cursor: pointer; padding: 8px 10px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; }
+.box summary::-webkit-details-marker { display: none; }
+.count { background: #fef3c7; color: #92400e; border-radius: 99px; padding: 0 8px; font-weight: 600; }
+.inner { padding: 0 10px 10px; }
+.item { border-left: 3px solid #e5d9c3; padding: 3px 8px; margin: 6px 0; font-size: 12px; color: #374151; }
+.tag { display: inline-block; font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin: 2px 4px 0 0; }
+.t-ind { background: #fee2e2; color: #991b1b; }
+.t-res { background: #dcfce7; color: #166534; }
+.t-oth { background: #e5e7eb; color: #374151; }
+.t-src { background: #dcfce7; color: #166534; }
+.t-nosrc { background: #fef3c7; color: #92400e; }
+.t-pred { background: #e0e7ff; color: #3730a3; }
+.words span { display: inline-block; background: #ffe4e6; color: #9f1239; border-radius: 6px; padding: 1px 7px; margin: 3px 4px 0 0; }
+.empty { color: #9ca3af; font-style: italic; }
+
+.questions { margin: 10px 0; background: #eff6ff; border-radius: 10px; padding: 8px 10px; }
+.questions b { color: #1d4ed8; }
+.questions ol { margin: 4px 0 0; padding-left: 18px; }
+
+.options { margin-top: 12px; color: #6b7280; font-size: 12px; }
+.options details { margin-top: 6px; }
+.options input[type=text] { width: 100%; padding: 5px; border: 1px solid #d1d5db; border-radius: 6px; margin: 4px 0; }

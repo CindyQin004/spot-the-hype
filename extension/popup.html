@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Spot the Hype</h1>
+    <p class="sub">We point things out. You decide.</p>
+  </header>
+
+  <button id="analyze">Check this article</button>
+  <div id="status" class="status"></div>
+  <div id="result"></div>
+
+  <div class="options">
+    <label><input type="checkbox" id="hover" checked /> Author hover cards</label>
+    <details>
+      <summary>Settings</summary>
+      <label>Backend URL <input id="api" type="text" /></label>
+      <button id="save" class="secondary">Save</button>
+    </details>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

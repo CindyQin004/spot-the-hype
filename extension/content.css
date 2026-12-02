@@ -1,0 +1,7 @@
+[data-sth-author] {
+  text-decoration: underline dotted #d97706 !important;
+  text-underline-offset: 3px !important;
+  cursor: help !important;
+}
+mark[data-sth="num"] { background: #fde68a !important; color: inherit !important; border-radius: 2px; }
+mark[data-sth="word"] { background: #fecdd3 !important; color: inherit !important; border-radius: 2px; }
