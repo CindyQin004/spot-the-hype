@@ -31,9 +31,10 @@ PREDICTION_WORDS = re.compile(
 QUOTE_WORDS = re.compile(r"\b(said|says|told|warned|warns|predicted|predicts|according to|wrote)\b", re.I)
 
 AI_INDUSTRY = re.compile(
-    r"\b(Altman|Amodei|Jensen Huang|Zuckerberg|Musk|Nadella|Pichai|Suleyman|Jassy|Benioff|"
-    r"OpenAI|Anthropic|Nvidia|Microsoft|Google|Meta|Amazon|Salesforce|"
+    r"\b(Altman|Amodei|Huang|Droege|Zuckerberg|Musk|Nadella|Pichai|Suleyman|Hassabis|Jassy|Benioff|"
+    r"OpenAI|Anthropic|Nvidia|NVIDIA|Scale AI|xAI|DeepMind|Microsoft|Google|Meta|Amazon|Salesforce|IBM|"
     r"Goldman Sachs|McKinsey|Accenture|Gartner|CEO)\b")
+
 RESEARCH = re.compile(
     r"\b(economists?|professor|researchers?|study|university|Bureau of Labor Statistics|"
     r"Federal Reserve|Brookings|Stanford|Yale|MIT|ILO)\b", re.I)
